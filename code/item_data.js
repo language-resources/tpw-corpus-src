@@ -17,5 +17,5 @@ const dialectData = [
   { id: "na", name: "Uknown", peoples: ["Uknown"], regions: ["Unkown"], },
   { id: "Pot", name: "Old Potiguara", peoples: ["Potiguara"], regions: ["RN","CE","PB","PE","coast"], },
   { id: "Sul", name: "Southern Tupi", peoples: ["Tamoio", "Southern Tupiniquim"], regions: ["RJ","SP","ES"], },
-  { id: "Nav", name: "Navarro's Standard Tupi", peoples: "None", regions: [], },
+  { id: "Nav", name: "Navarro's Standard Tupi", peoples: "None", regions: ["AC","AL","AP","AM","BA","CE","DF","ES","GO","MA","MT","MS","MG","PA","PB","PR","PE","PI","RJ","RN","RS","RO","RR","SC","SP","SE","TO"], },
 ]
