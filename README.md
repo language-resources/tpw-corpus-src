@@ -1,3 +1,10 @@
 # tpw-corpus-src
+## Phonemes
+https://language-resources.github.io/tpw-corpus-src/phonemes.txt
 ## Texts
-https://language-resources.github.io/tpw-corpus-src/cartas_dos_%C3%ADndios_camar%C3%B5es
+https://language-resources.github.io/cartas_dos_índios_camarões/carta-1.txt
+https://language-resources.github.io/cartas_dos_índios_camarões/carta-2.txt
+https://language-resources.github.io/cartas_dos_índios_camarões/carta-3.txt
+https://language-resources.github.io/cartas_dos_índios_camarões/carta-4.txt
+https://language-resources.github.io/cartas_dos_índios_camarões/carta-5.txt
+https://language-resources.github.io/cartas_dos_índios_camarões/carta-6.txt
